@@ -36,3 +36,7 @@
 * Posible [plugin para exportar a Flickr](http://gallery2flickr.sourceforge.net/).
 * Crear bloque en blog.dramor.net con la descripción del álbum y enlace a Flickr.
 * Importar y convertir fotos.dramor.net en redirección.
+
+## http://Home.dramor.net/
+
+* De momento mover al nuevo alojamiento ...
