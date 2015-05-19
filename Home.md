@@ -9,10 +9,10 @@
 
 ## Contenido
 
+* Importar blog en Blogger
+* Importar comentarios en Disqus
 * Poner teaser en los últimos artículos
 * Revisar información SEO
-* Importar comentarios en Disqus
-* Importar blog en Blogger
 * Mover imágenes a carpeta de imágenes de artículos y cambiar URLs
   ( sustituir: http://dramor.net/archivos/blog por http://blog.dramor.net/images/articles )
 * Hecho todo esto se puede alojar blog.dramor.net en github ([si se pueden usar CNAMES DNS](https://help.github.com/articles/tips-for-configuring-a-cname-record-with-your-dns-provider/))
@@ -20,9 +20,9 @@
 
 ## Páginas
 
-* Revisar /info/ (acerca de)
-* Formulario de contacto, buscar alternativas.
-* Sidebar: decidir si lo ponemos en el archivo y/o los artículos.
+* Revisar /info/ (acerca de) HECHO
+* Formulario de contacto, buscar alternativas. HECHO: tawk.to
+* Sidebar: decidir si lo ponemos en el archivo y/o los artículos. HECHO: por ahora solo listado.
 
 # Otros temas en dramor.net
 
