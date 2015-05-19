@@ -2,6 +2,7 @@
 
 * [Plugin de importacion desde Wordpress](http://import.jekyllrb.com/docs/wordpress/)
 * [Importación desde Wordpress y comentarios sobre Disqus](http://blog.8thcolor.com/en/2014/05/migrate-from-wordpress/)
+* [Importación desde Blogger](http://import.jekyllrb.com/docs/blogger/)
 * [Tema Feeling-Responsive](http://phlow.github.io/feeling-responsive/)
 
 # Temas por hacer en Blog
@@ -11,8 +12,10 @@
 * Poner teaser en los últimos artículos
 * Revisar información SEO
 * Importar comentarios en Disqus
+* Importar blog en Blogger
 * Mover imágenes a carpeta de imágenes de artículos y cambiar URLs
   ( sustituir: http://dramor.net/archivos/blog por http://blog.dramor.net/images/articles )
+* Hecho todo esto se puede alojar blog.dramor.net en github ([si se pueden usar CNAMES DNS](https://help.github.com/articles/tips-for-configuring-a-cname-record-with-your-dns-provider/))
 
 ## Páginas
 
