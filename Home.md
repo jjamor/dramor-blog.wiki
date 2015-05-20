@@ -16,8 +16,9 @@ exportar los datos desde ahí. HECHO
 * Importar comentarios en Disqus HECHO
 * Mover imágenes a carpeta de imágenes de artículos y cambiar URLs
   ( sustituir: http://dramor.net/archivos/blog por http://blog.dramor.net/images/articles ) (Como esto requiere editar los posts en jekyll, hay que dejarlo bien antes de continuar los siguientes pasos...)
-* Poner teaser en los últimos artículos
-* Revisar información SEO
+En _posts/* hacemos algo como: `sed -i -e 's/http:\/\/dramor\.net\/archivos\/blog/{{ site\.urlimg }}\/articles/g'`
+* Poner teaser en los últimos artículos HECHO
+* Revisar información SEO HECHO
 * Hecho todo esto se puede alojar blog.dramor.net en github ([si se pueden usar CNAMES DNS](https://help.github.com/articles/tips-for-configuring-a-cname-record-with-your-dns-provider/))
 * Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/) [2](https://help.github.com/articles/about-custom-domains-for-github-pages-sites/) [3](http://stackoverflow.com/questions/9082499/custom-domain-for-github-project-pages)
 
