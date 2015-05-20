@@ -10,10 +10,10 @@
 ## Contenido
 
 * Importar blog de Blogger y Wordpress HECHO (se debe repetir, ver más adelante)
+* Cambio de permalinks de wordpress a YYYY/MM/titulo HECHO
 * Antes de importar comentarios a Disqus es necesario publicar el blog Wordpress a blog.dramor.net y
-exportar los datos desde ahí.
-* Cambio de permalinks de wordpress a YYYY/MM/titulo
-* Importar comentarios en Disqus
+exportar los datos desde ahí. HECHO
+* Importar comentarios en Disqus HECHO
 * Mover imágenes a carpeta de imágenes de artículos y cambiar URLs
   ( sustituir: http://dramor.net/archivos/blog por http://blog.dramor.net/images/articles ) (Como esto requiere editar los posts en jekyll, hay que dejarlo bien antes de continuar los siguientes pasos...)
 * Poner teaser en los últimos artículos
