@@ -9,24 +9,23 @@
 
 ## Contenido
 
-* Importar blog de Blogger y Wordpress HECHO (se debe repetir, ver más adelante)
-* Cambio de permalinks de wordpress a YYYY/MM/titulo HECHO
-* Antes de importar comentarios a Disqus es necesario publicar el blog Wordpress a blog.dramor.net y
-exportar los datos desde ahí. HECHO
-* Importar comentarios en Disqus HECHO
-* Mover imágenes a carpeta de imágenes de artículos y cambiar URLs
+* (OK) Importar blog de Blogger y Wordpress (se debe repetir, ver más adelante)
+* (OK) Cambio de permalinks de wordpress a YYYY/MM/titulo
+* (OK) Antes de importar comentarios a Disqus es necesario publicar el blog Wordpress a blog.dramor.net y exportar los datos desde ahí.
+* (OK) Importar comentarios en Disqus
+* (OK) Mover imágenes a carpeta de imágenes de artículos y cambiar URLs
   ( sustituir: http://dramor.net/archivos/blog por http://blog.dramor.net/images/articles ) (Como esto requiere editar los posts en jekyll, hay que dejarlo bien antes de continuar los siguientes pasos...)
 En _posts/* hacemos algo como: `sed -i -e 's/http:\/\/dramor\.net\/archivos\/blog/{{ site\.urlimg }}\/articles/g'`
-* Poner teaser en los últimos artículos HECHO
-* Revisar información SEO HECHO
-* Hecho todo esto se puede alojar blog.dramor.net en github ([si se pueden usar CNAMES DNS](https://help.github.com/articles/tips-for-configuring-a-cname-record-with-your-dns-provider/))
-* Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/) [2](https://help.github.com/articles/about-custom-domains-for-github-pages-sites/) [3](http://stackoverflow.com/questions/9082499/custom-domain-for-github-project-pages)
+* (OK) Poner teaser en los últimos artículos (es también información para SEO)
+* (PENDIENTE) Hecho todo esto se puede alojar blog.dramor.net en github ([si se pueden usar CNAMES DNS](https://help.github.com/articles/tips-for-configuring-a-cname-record-with-your-dns-provider/))
+
+Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/) [2](https://help.github.com/articles/about-custom-domains-for-github-pages-sites/) [3](http://stackoverflow.com/questions/9082499/custom-domain-for-github-project-pages)
 
 ## Páginas
 
-* Revisar /info/ (acerca de) HECHO
-* Formulario de contacto, buscar alternativas. HECHO: tawk.to
-* Sidebar: decidir si lo ponemos en el archivo y/o los artículos. HECHO: por ahora solo listado.
+* (OK) Revisar /info/ (acerca de)
+* (OK) Formulario de contacto, buscar alternativas. (tawk.to)
+* (OK) Sidebar: decidir si lo ponemos en el archivo y/o los artículos. por ahora solo listado.
 
 # Otros temas en dramor.net
 
