@@ -33,14 +33,14 @@ Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-c
 ## Limpieza de http://dramor.net/
 
 * Objetivo quedarnos con lo que hay en github. Para archivar: fichero gece2.0.zip, carpetas nena, kasimoin+kasimoindata, dokuwiki-opensolaris, o publicar en otra URL con PHP (ej: http://archive.dramor.net/ )
-* Otros sitios a archivar: caparty.geek.org.es
+* Otros sitios a archivar: caparty.geek.org.es (alojado en Github) (OK)
 * Resto borrar de cuenta en schumann.dreamhost.com.
 
 ## http://fotos.dramor.net/
 
 * (OK) Posible [plugin para exportar a Flickr](http://gallery2flickr.sourceforge.net/) DESCARTADO: No compatible con Yahoo-Flickr. Importamos todo a mano
 * (PENDIENTE) Crear bloque en blog.dramor.net con la descripción del álbum y enlace a Flickr.
-* (PENDIENTE) Importar y convertir fotos.dramor.net en redirección hacia https://www.flickr.com/photos/dramor/albums
+* (PENDIENTE) Convertir fotos.dramor.net en redirección hacia https://www.flickr.com/photos/dramor/albums
 
 ## http://Home.dramor.net/
 
