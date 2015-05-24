@@ -17,10 +17,10 @@
   ( sustituir: http://dramor.net/archivos/blog por http://blog.dramor.net/images/articles ) (Como esto requiere editar los posts en jekyll, hay que dejarlo bien antes de continuar los siguientes pasos...)
 En _posts/* hacemos algo como: `sed -i -e 's/http:\/\/dramor\.net\/archivos\/blog/{{ site\.urlimg }}\/articles/g'`
 * (OK) Poner teaser en los últimos artículos (es también información para SEO)
-* (PENDIENTE) Hecho todo esto se puede alojar blog.dramor.net en github ([si se pueden usar CNAMES DNS](https://help.github.com/articles/tips-for-configuring-a-cname-record-with-your-dns-provider/) [otra referencia](http://www.sarahjikim.com/blog/20140424.html))
+* (PENDIENTE) Hecho todo esto se puede alojar blog.dramor.net en github ([si se pueden usar CNAMES DNS](https://help.github.com/articles/tips-for-configuring-a-cname-record-with-your-dns-provider/))
 * (PENDIENTE). Pull request 1: Soporte de tawk.to. Pull request 2: Corrección de la visualización en Android (duplicado enlace a Blog en el menú)
 
-Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/) [2](https://help.github.com/articles/about-custom-domains-for-github-pages-sites/) [3](http://stackoverflow.com/questions/9082499/custom-domain-for-github-project-pages)
+Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/) [2](https://help.github.com/articles/about-custom-domains-for-github-pages-sites/) [3](http://stackoverflow.com/questions/9082499/custom-domain-for-github-project-pages) [4](http://www.sarahjikim.com/blog/20140424.html)
 
 ## Páginas
 
