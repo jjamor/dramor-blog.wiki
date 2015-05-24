@@ -38,10 +38,10 @@ Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-c
 
 ## http://fotos.dramor.net/
 
-* Posible [plugin para exportar a Flickr](http://gallery2flickr.sourceforge.net/) DESCARTADO: No compatible con Yahoo-Flickr. Importamos todo a mano (OK)
-* Crear bloque en blog.dramor.net con la descripción del álbum y enlace a Flickr. (PENDIENTE)
-* Importar y convertir fotos.dramor.net en redirección hacia https://www.flickr.com/photos/dramor/albums (PENDIENTE)
+* (OK) Posible [plugin para exportar a Flickr](http://gallery2flickr.sourceforge.net/) DESCARTADO: No compatible con Yahoo-Flickr. Importamos todo a mano
+* (PENDIENTE) Crear bloque en blog.dramor.net con la descripción del álbum y enlace a Flickr.
+* (PENDIENTE) Importar y convertir fotos.dramor.net en redirección hacia https://www.flickr.com/photos/dramor/albums
 
 ## http://Home.dramor.net/
 
-* De momento mover al nuevo alojamiento ...
+* (PENDIENTE) De momento mover al nuevo alojamiento o a un nuevo repositorio Github.
