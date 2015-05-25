@@ -32,9 +32,16 @@ Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-c
 
 ## Limpieza de http://dramor.net/
 
-* Objetivo quedarnos con lo que hay en github. Para archivar: fichero gece2.0.zip, carpetas nena, kasimoin+kasimoindata, dokuwiki-opensolaris, o publicar en otra URL con PHP (ej: http://archive.dramor.net/ )
+* Crear archive.dramor.net en Dreamhost (OK)
+* Objetivo quedarnos con lo que hay en github. Para archivar: fichero gece2.0.zip, carpetas nena, kasimoin+kasimoindata, dokuwiki-opensolaris, o publicar en otra URL con PHP (ej: http://archive.dramor.net/ ) (PENDIENTE)
 * Otros sitios a archivar: caparty.geek.org.es (alojado en Github) (OK)
 * Resto borrar de cuenta en schumann.dreamhost.com.
+
+## Alojamiento de http://dramor.net/ en github
+
+* Renombrar rama master a gh-pages en local y en remoto (OK) [Notas Gestión Ramas](http://stackoverflow.com/questions/8762601/how-do-i-rename-my-git-master-branch-to-release)
+* Fichero CNAME con contenido www.dramor.net (OK)
+* Entradas DNS en joker: www.dramor.net alias de jjamor.github.io (OK) y dramor.net un URL-forward a http://www.dramor.net/ (OK)
 
 ## http://fotos.dramor.net/
 
