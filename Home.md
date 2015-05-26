@@ -39,9 +39,10 @@ Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-c
 
 ## Alojamiento de http://dramor.net/ en github
 
-* Renombrar rama master a gh-pages en local y en remoto (OK) [Notas Gestión Ramas](http://stackoverflow.com/questions/8762601/how-do-i-rename-my-git-master-branch-to-release)
-* Fichero CNAME con contenido www.dramor.net (OK)
-* Entradas DNS en joker: www.dramor.net alias de jjamor.github.io (OK) y dramor.net un URL-forward a http://www.dramor.net/ (OK)
+* PARA RESOLVER: Página 404 personalizada, redirecciones de /blog/*
+* Renombrar rama master a gh-pages en local y en remoto (ABORT) [Notas Gestión Ramas](http://stackoverflow.com/questions/8762601/how-do-i-rename-my-git-master-branch-to-release)
+* Fichero CNAME con contenido www.dramor.net (ABORT)
+* Entradas DNS en joker: www.dramor.net alias de jjamor.github.io (OK) y dramor.net un URL-forward a http://www.dramor.net/ (ABORT)
 
 ## http://fotos.dramor.net/
 
