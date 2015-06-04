@@ -54,19 +54,19 @@ Sobre alojamiento en Github: [1](https://help.github.com/articles/setting-up-a-c
 
 * (PENDIENTE) Migraremos contenido a blog.dramor.net. Detalle a continuación.
 * (REVISAR) Redirecciones 301 a realizar (ref: http://home.dramor.net/ )
-  / ==> http://blog.dramor.net/investigacion_cv/
+  / ==> http://blog.dramor.net/research/
 
-  cv.html ==> http://blog.dramor.net/investigacion_cv/cv/
+  cv.html ==> http://blog.dramor.net/research/cv.html
 
-  /pfc/ ==> http://blog.dramor.net/investigacion_cv/pfc/
+  /pfc/ ==> http://blog.dramor.net/research/pfc/
 
-  /curriculum/cictcv.pdf ==> http://blog.dramor.net/investigacion_cv/curriculum/cictcv.pdf (forbidden: no requerido)
+  /curriculum/cictcv.pdf ==> http://blog.dramor.net/research/curriculum/cictcv.pdf (forbidden: no requerido)
 
-  /research.html ==> http://blog.dramor.net/investigacion_cv/investigacion/
+  /research.html ==> http://blog.dramor.net/research/investigacion.html
 
-  /research ==> http://blog.dramor.net/investigacion_cv/research/ (copiar árbol)
+  /research ==> http://blog.dramor.net/research/ (copiar carpetas: books, articles)
 
-  /swlibre.html ==> http://blog.dramor.net/investigacion_cv/swlibre/
+  /swlibre.html ==> http://blog.dramor.net/research/swlibre.html
 
   
   
